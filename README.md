@@ -2,7 +2,6 @@
 
 **Objetivo principal:** documentar meus projetos desenvolvidos durante a faculdade, organizando exercícios, atividades e projetos por disciplina e semestre.
 
-**Última atualização:** 2026-09-25
 
 ## Como navegar pelo repositório
 

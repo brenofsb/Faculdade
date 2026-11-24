@@ -1,30 +1,39 @@
 # minhas_favoritas
 
 **Disciplina:** DFE - Desenvolvimento Front-End  
-**Última atualização:** 2026-09-24
+**Semestre:** 2º
 
 ## Visão geral
-Página estática em HTML que reúne links para sites e conteúdos favoritos do autor, formando uma espécie de página de favoritos pessoal.
+Página estática em HTML que reúne links de sites e conteúdos favoritos do autor (YouTube, Spotify e Crunchyroll), organizados em uma lista numerada com sublistas.
 
 ## Objetivo
-Organizar links importantes em uma página visualmente simples e funcional.
+Praticar links, imagens e listas ordenadas e aninhadas em HTML.
 
 ## Funcionalidades
-- Título e apresentação inicial
-- Lista de páginas favoritas
-- Links para conteúdos e canais preferidos
-- Imagem ilustrativa
-- Estrutura de lista em HTML
+- Exibir título, texto de apresentação e imagem ilustrativa
+- Listar sites favoritos com links
+- Agrupar conteúdos favoritos de cada site em sublistas
 
-## Tecnologias
-- HTML
+## Tecnologias e conceitos
+- HTML5
+- Links (`a`), imagens (`img`) e listas (`ol`, `ul`, `li`)
+
+## Arquivos
+| Arquivo | Descrição |
+|---|---|
+| [`src/minhas_favoritas.html`](./src/minhas_favoritas.html) | Página completa (sem CSS) |
 
 ## Como rodar
-1. Acesse a pasta do projeto:
+
+**Requisitos:** navegador web com acesso à internet
+
+1. Na raiz do repositório, acesse a pasta do projeto:
    ```bash
    cd 2-semestre/DFE/atividades-individuais/minhas_favoritas
    ```
-2. Abra o arquivo `src/minhas_favoritas.html` em um navegador.
+2. Abra o arquivo `src/minhas_favoritas.html` no navegador (duplo clique ou arrastando para a janela).
 
-## Arquivo principal
-- [src/minhas_favoritas.html](./src/minhas_favoritas.html)
+## Limitações conhecidas
+- A imagem é carregada de um endereço externo e some se o link sair do ar.
+- O `<h3>` está dentro do `<ol>` e as sublistas `<ul>` ficam fora dos `<li>`, o que não é HTML válido.
+- A página não tem CSS.

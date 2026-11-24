@@ -1,31 +1,40 @@
 # menu_de_carnes
 
 **Disciplina:** DFE - Desenvolvimento Front-End  
-**Última atualização:** 2026-09-24
+**Semestre:** 2º
 
 ## Visão geral
-Página estática em HTML para apresentar um menu de carnes em formato simples e visualmente organizado.
+Página estática em HTML e CSS que apresenta um menu de carnes: um cabeçalho com título e uma barra de itens logo abaixo.
 
 ## Objetivo
-Exibir uma lista de opções de carnes em um layout básico de página web.
+Praticar a estrutura básica de uma página e a estilização de cabeçalho e lista de navegação com CSS.
 
 ## Funcionalidades
-- Cabeçalho com título da página
-- Lista de itens do menu
-- Estilização com CSS
-- Estrutura básica de página HTML
+- Exibir cabeçalho com o título do menu
+- Listar nove tipos de carne em uma barra horizontal
+- Estilizar cores, bordas e espaçamentos com CSS externo
 
-## Tecnologias
-- HTML
-- CSS
+## Tecnologias e conceitos
+- HTML5
+- CSS3 (arquivo externo)
+- Elementos `header`, `nav`, `ul` e `li`
+
+## Arquivos
+| Arquivo | Descrição |
+|---|---|
+| [`src/menu_de_carnes.html`](./src/menu_de_carnes.html) | Estrutura da página |
+| [`src/style.css`](./src/style.css) | Estilos da página |
 
 ## Como rodar
-1. Acesse a pasta do projeto:
+
+**Requisitos:** navegador web
+
+1. Na raiz do repositório, acesse a pasta do projeto:
    ```bash
    cd 2-semestre/DFE/atividades-individuais/menu_de_carnes
    ```
-2. Abra o arquivo `src/menu_de_carnes.html` em um navegador.
+2. Abra o arquivo `src/menu_de_carnes.html` no navegador (duplo clique ou arrastando para a janela).
 
-## Arquivo principal
-- [src/menu_de_carnes.html](./src/menu_de_carnes.html)
-- [src/style.css](./src/style.css)
+## Limitações conhecidas
+- Os itens do menu não são links.
+- O atributo `lang` do HTML está como `en`, mas o conteúdo é em português.
