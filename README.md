@@ -51,6 +51,7 @@ Projetos desenvolvidos fora deste repositório, mas que também fazem parte da m
 
 - [Cinema](https://github.com/brenofsb/Cinema.git)
 - [Sistema Copa Universitária](https://github.com/brenofsb/sistema-copa-universitaria.git)
+- [Gestão de empréstimos](https://github.com/brenofsb/gestao_emprestimo.git)
 
 ## Créditos
 Atividades feitas em dupla têm o colega creditado como colaborador oficial do repositório e via Co-authored-by nos commits, além de serem mencionadas no README da respectiva atividade.
